@@ -745,6 +745,36 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4780306181536148340, guid: a19c251e92724a14fa3d898d43cea0e0,
+        type: 3}
+      propertyPath: onHealthChanged.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4780306181536148340, guid: a19c251e92724a14fa3d898d43cea0e0,
+        type: 3}
+      propertyPath: onHealthChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 394229163}
+    - target: {fileID: 4780306181536148340, guid: a19c251e92724a14fa3d898d43cea0e0,
+        type: 3}
+      propertyPath: onHealthChanged.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4780306181536148340, guid: a19c251e92724a14fa3d898d43cea0e0,
+        type: 3}
+      propertyPath: onHealthChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: UpdateLifeBar
+      objectReference: {fileID: 0}
+    - target: {fileID: 4780306181536148340, guid: a19c251e92724a14fa3d898d43cea0e0,
+        type: 3}
+      propertyPath: onHealthChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UI_LifeController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4780306181536148340, guid: a19c251e92724a14fa3d898d43cea0e0,
+        type: 3}
+      propertyPath: onHealthChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
